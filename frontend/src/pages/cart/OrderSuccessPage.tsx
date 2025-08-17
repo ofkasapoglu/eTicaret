@@ -1,0 +1,1 @@
+import React from 'react'; const OrderSuccessPage: React.FC = () => <div className="container"><h1>Sipariş Başarılı</h1><p>Bu sayfa henüz geliştirilme aşamasındadır.</p></div>; export default OrderSuccessPage;

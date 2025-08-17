@@ -1,0 +1,146 @@
+.user-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-main {
+  flex: 1;
+  padding: 40px 0;
+  background-color: #f8f9fa;
+}
+
+.user-sidebar {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.sidebar-header {
+  padding: 20px;
+  background-color: #007bff;
+  color: white;
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.sidebar-nav {
+  padding: 0;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li {
+  border-bottom: 1px solid #e9ecef;
+}
+
+.nav-list li:last-child {
+  border-bottom: none;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #f8f9fa;
+  color: #007bff;
+}
+
+.nav-link.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.nav-link.active .nav-icon {
+  opacity: 1;
+}
+
+.nav-icon {
+  font-size: 18px;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.user-content {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  min-height: 500px;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .user-main {
+    padding: 20px 0;
+  }
+
+  .user-sidebar {
+    margin-bottom: 20px;
+  }
+
+  .sidebar-header {
+    padding: 15px;
+  }
+
+  .sidebar-header h3 {
+    font-size: 18px;
+  }
+
+  .nav-link {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+
+  .nav-icon {
+    font-size: 16px;
+  }
+
+  .user-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .user-main {
+    padding: 15px 0;
+  }
+
+  .sidebar-header {
+    padding: 12px 15px;
+  }
+
+  .sidebar-header h3 {
+    font-size: 16px;
+  }
+
+  .nav-link {
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+
+  .nav-icon {
+    font-size: 14px;
+  }
+
+  .user-content {
+    padding: 15px;
+  }
+}
+

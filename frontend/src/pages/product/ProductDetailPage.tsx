@@ -1,0 +1,1 @@
+import React from 'react'; const ProductDetailPage: React.FC = () => <div className="container"><h1>Ürün Detayı</h1><p>Bu sayfa henüz geliştirilme aşamasındadır.</p></div>; export default ProductDetailPage;
